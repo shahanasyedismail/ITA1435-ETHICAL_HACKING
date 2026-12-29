@@ -1,0 +1,15 @@
+$ rm -v del.txt
+removed 'del.txt'
+
+$ users
+SHAHANA
+
+$ tree
+.
+├── a.txt
+├── ex1.txt
+├── nums.txt
+└── screenshots
+
+2 directories, 3 files
+

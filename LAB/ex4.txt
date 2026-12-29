@@ -1,0 +1,18 @@
+$ mkdir -v testdir
+mkdir: created directory 'testdir'
+
+$ ls -la
+total 36
+drwxr-xr-x 4 SHAHANA SHAHANA 4096 Dec 29 10:39 .
+drwx------ 7 SHAHANA SHAHANA 4096 Dec 29 10:36 ..
+-rw-r--r-- 1 SHAHANA SHAHANA   11 Dec 29 10:38 a.txt
+-rw-r--r-- 1 SHAHANA SHAHANA  161 Dec 29 10:39 ex1.txt
+-rw-r--r-- 1 SHAHANA SHAHANA  212 Dec 29 10:39 ex3.txt
+-rw-r--r-- 1 SHAHANA SHAHANA   64 Dec 29 10:39 ex4.txt
+-rw-r--r-- 1 SHAHANA SHAHANA  141 Dec 29 10:38 nums.txt
+drwxr-xr-x 2 SHAHANA SHAHANA 4096 Dec 29 10:36 screenshots
+drwxr-xr-x 2 SHAHANA SHAHANA 4096 Dec 29 10:39 testdir
+
+$ cat a.txt
+Hello Kali
+

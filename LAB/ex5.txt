@@ -1,0 +1,12 @@
+$ uptime
+ 10:39:15 up 22 min,  1 user,  load average: 0.10, 0.11, 0.08
+
+$ date
+Tue Dec 29 10:39:15 AM IST 2026
+
+$ mv -v a.txt testdir/b.txt
+renamed 'a.txt' -> 'testdir/b.txt'
+
+$ ls testdir
+b.txt
+
