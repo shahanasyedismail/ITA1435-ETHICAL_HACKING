@@ -1,0 +1,20 @@
+$ cd Documents
+
+$ pwd
+/home/SHAHANA/Documents
+
+$ cp -v file1.txt backup.txt
+'file1.txt' -> 'backup.txt'
+
+$ ls -l file1.txt backup.txt
+-rw-r--r-- 1 SHAHANA SHAHANA 11 Dec 31 13:19 backup.txt
+-rw-r--r-- 1 SHAHANA SHAHANA 11 Dec 31 13:19 file1.txt
+
+$ cat backup.txt
+Hello Kali
+
+$ cd ..
+
+$ pwd
+/home/SHAHANA
+
