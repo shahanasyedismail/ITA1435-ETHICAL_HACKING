@@ -1,0 +1,16 @@
+$ touch sample.txt
+
+$ ls -l sample.txt
+-rw-r--r-- 1 SHAHANA SHAHANA 0 Dec 31 13:16 sample.txt
+
+$ pwd
+/home/SHAHANA/exp6
+
+$ wget -nv https://www.gnu.org/licenses/gpl-3.0.txt
+2026-12-31 13:16:37 URL:https://www.gnu.org/licenses/gpl-3.0.txt [35149/35149] -> "gpl-3.0.txt" [1]
+
+$ ls -l
+total 36
+-rw-r--r-- 1 SHAHANA SHAHANA 35149 Sep 30  2017 gpl-3.0.txt
+-rw-r--r-- 1 SHAHANA SHAHANA     0 Dec 31 13:16 sample.txt
+
