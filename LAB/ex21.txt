@@ -1,0 +1,8 @@
+$ cat sample.sh   (Linux equivalent of a .bat file)
+#!/bin/bash
+echo "Welcome to Ethical Hacking Lab"
+read -p "Press Enter to continue..."
+
+$ ./sample.sh
+Welcome to Ethical Hacking Lab
+(script paused here, waiting for Enter key — as shown above)
