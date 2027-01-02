@@ -1,0 +1,7 @@
+$ whois example.com
+
+$ Google Dork: site:example.com
+(run manually in browser — see note below)
+
+$ Google Dork: filetype:pdf site:example.com
+(run manually in browser — see note below)
