@@ -1,0 +1,39 @@
+$ nikto -h http://127.0.0.1:8080
+- Nikto v2.6.1
+---------------------------------------------------------------------------
++ Target IP:          127.0.0.1
++ Target Hostname:    127.0.0.1
++ Target Port:        8080
++ Platform:           Unknown
++ Start Time:         2027-01-02 22:01:29 (GMT5.5)
+---------------------------------------------------------------------------
++ Server: SimpleHTTP/0.6 Python/3.14.11
++ No CGI Directories found (use '-C all' to force check all possible dirs). CGI tests skipped.
++ [013587] /: Suggested security header missing: x-content-type-options. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options
++ [013587] /: Suggested security header missing: strict-transport-security. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
++ [013587] /: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy
++ [013587] /: Suggested security header missing: content-security-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
++ [013587] /: Suggested security header missing: referrer-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy
++ [600720] SimpleHTTP/0.6 appears to be outdated (current is at least 1.2).
++ [000327] /./: Appending '/./' to a directory allows indexing.
++ [000396] //: Apache on Red Hat Linux release 9 reveals the root directory listing by default if there is no index page.
++ [001407] /?PageServices: The remote server may allow directory listings through Web Publisher by forcing the server to show all files via 'open directory browsing'. Web Publisher should be disabled. See: https://nvd.nist.gov/vuln/detail/CVE-1999-0269
++ [001408] /?wp-cs-dump: The remote server may allow directory listings through Web Publisher by forcing the server to show all files via 'open directory browsing'. Web Publisher should be disabled. See: https://nvd.nist.gov/vuln/detail/CVE-1999-0269
++ [003029] ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////: Abyss 1.03 reveals directory listing when multiple /'s are requested. See: https://nvd.nist.gov/vuln/detail/CVE-2002-1078
++ [006530] /.git/index: Git Index file may contain directory listing information.
++ [006609] /.git/HEAD: Git HEAD file found. Full repo details may be present.
++ [006807] /.git/config: Git config file found. Infos about repo details may be present.
++ [007342] /: X-Frame-Options header is deprecated and was replaced with the Content-Security-Policy HTTP header with the frame-ancestors directive. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options
++ [007352] /: The X-Content-Type-Options header is not set. This could allow the user agent to render the content of the site in a different fashion to the MIME type. See: https://www.netsparker.com/web-vulnerability-scanner/vulnerabilities/missing-content-type-header/
++ 8142 requests: 4 errors and 16 items reported on the remote host
++ End Time:           2027-01-02 22:01:44 (GMT5.5) (15 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested
+
+
+      *********************************************************************
+      Portions of the server's headers (Python/3.14.11) are not in
+      the Nikto 2.6.1 database or are newer than the known string. Would you like
+      to submit this information (*no server specific data*) to CIRT.net
+      for a Nikto update (or you may email to sullo@cirt.net) (y/n)? 
+
