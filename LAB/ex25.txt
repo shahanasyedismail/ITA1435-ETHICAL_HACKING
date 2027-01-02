@@ -1,0 +1,28 @@
+$ cat square.sh
+#!/bin/bash
+echo "Enter a number:"
+read n
+square=$((n*n))
+echo "Square = $square"
+
+$ ./square.sh
+Enter a number:
+Square = 25
+
+$ cat largest.sh
+#!/bin/bash
+echo "Enter three numbers:"
+read a b c
+if [ $a -ge $b ] && [ $a -ge $c ]
+then
+echo "$a is largest"
+elif [ $b -ge $a ] && [ $b -ge $c ]
+then
+echo "$b is largest"
+else
+echo "$c is largest"
+fi
+
+$ ./largest.sh
+Enter three numbers:
+25 is largest
