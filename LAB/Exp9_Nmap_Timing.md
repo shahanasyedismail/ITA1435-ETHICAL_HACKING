@@ -9,11 +9,11 @@ Timing options control the speed and stealthiness of Nmap scans.
 ## Commands
 
 ### i) Polite IDS Evasion
-    nmap -T2 127.0.0.1
+    nmap -T2 -F 127.0.0.1
 Description: Slows down scanning to reduce the chance of detection.
 
 ### ii) Normal Scan
-    nmap -T3 127.0.0.1
+    nmap -T3 -F 127.0.0.1
 Description: Default balanced scanning speed.
 
 ## Procedure
