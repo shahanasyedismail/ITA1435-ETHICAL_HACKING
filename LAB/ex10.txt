@@ -1,0 +1,31 @@
+$ free
+               total        used        free      shared  buff/cache   available
+Mem:        16176996      576668    15661072        4212      132608    15600328
+Swap:        4194304           0     4194304
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       563Mi        14Gi       4.1Mi       129Mi        14Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+$ sort file.txt
+Apple
+Banana
+Orange
+
+$ sort -r file.txt
+Orange
+Banana
+Apple
+
+$ history 10
+  133  git pull
+  134  git rm -f LAB/Exp9_Nmap_Timing.md
+  135  {   echo '$ nmap -T2 -F 127.0.0.1';   nmap -T2 -F 127.0.0.1;   echo;   echo '$ nmap -T3 -F 127.0.0.1';   nmap -T3 -F 127.0.0.1; } | tee LAB/ex9.txt
+  136  git add LAB/ex9.txt
+  137  git commit -m "Add ex9"
+  138  git push
+  139  cd ~/ITA1435-ETHICAL_HACKING
+  140  git pull
+  141  printf 'Banana\nOrange\nApple\n' > file.txt
+  142  {   for c in "free" "free -h" "sort file.txt" "sort -r file.txt"; do     echo "\$ $c";     eval "$c";     echo;   done;   echo '$ history 10';   history | tail -n 10; } | tee LAB/ex10.txt
