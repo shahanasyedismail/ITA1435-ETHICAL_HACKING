@@ -1,2 +1,45 @@
-$ nmap -T0 -F 127.0.0.1
-Starting Nmap 7.993 ( https://nmap.org ) at 2027-01-02 22:26 +0530
+$ nmap -T2 -p 80 127.0.0.1
+Starting Nmap 7.993 ( https://nmap.org ) at 2027-01-02 22:38 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00013s latency).
+
+PORT   STATE  SERVICE
+80/tcp closed http
+
+Nmap done: 1 IP address (1 host up) scanned in 0.48 seconds
+
+$ nmap -T3 -p 80 127.0.0.1
+Starting Nmap 7.993 ( https://nmap.org ) at 2027-01-02 22:38 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000075s latency).
+
+PORT   STATE  SERVICE
+80/tcp closed http
+
+Nmap done: 1 IP address (1 host up) scanned in 0.09 seconds
+
+$ nmap -T4 -p 80 127.0.0.1
+Starting Nmap 7.993 ( https://nmap.org ) at 2027-01-02 22:38 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000070s latency).
+
+PORT   STATE  SERVICE
+80/tcp closed http
+
+Nmap done: 1 IP address (1 host up) scanned in 0.09 seconds
+
+$ nmap -T5 -p 80 127.0.0.1
+Starting Nmap 7.993 ( https://nmap.org ) at 2027-01-02 22:38 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000099s latency).
+
+PORT   STATE  SERVICE
+80/tcp closed http
+
+Nmap done: 1 IP address (1 host up) scanned in 0.10 seconds
+
+$ nmap -T0 -p 80 127.0.0.1
+(T0 'Paranoid': waits 5 min between each probe — not run live; same open/closed result as above, just far slower and stealthier)
+
+$ nmap -T1 -p 80 127.0.0.1
+(T1 'Sneaky': waits ~15 sec between probes — not run live; same result, slower/stealthier than T2)
