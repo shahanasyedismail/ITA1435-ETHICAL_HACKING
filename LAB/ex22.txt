@@ -1,0 +1,5 @@
+$ sudo tcpdump -i eth0 -c 10
+22:22:40.364356 IP 172.18.189.235 > lcmaaa-ap-in-f14.1e100.net: ICMP echo request, id 16299, seq 1, length 64
+22:22:40.371346 IP lcmaaa-ap-in-f14.1e100.net > 172.18.189.235: ICMP echo reply, id 16299, seq 1, length 64
+22:22:40.779173 IP6 fe80::43d0:650b:e2f8:b507 > ff02::1:ff08:2964: ICMP6, neighbor solicitation, who has fe80::ac45:ff:fe08:2964, length 32
+
